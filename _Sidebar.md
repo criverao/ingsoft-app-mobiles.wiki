@@ -17,13 +17,13 @@
 #### Reuniones semanales
 * [Evidencias](evidencias)
 #### Inception
-* [GitFlow]()
-* [Planning Poker]()
-* [UX/UI]()
-* [Retrospectiva]()
+* GitFlow
+* Planning Poker
+* UX/UI
+* Retrospectiva
 #### Sprint 1
-* [Retrospectiva]()
+* Retrospectiva
 #### Sprint 2
-* [Retrospectiva]()
+* Retrospectiva
 #### Sprint 3
-* [Retrospectiva]()
+* Retrospectiva
