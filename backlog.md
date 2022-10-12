@@ -1,4 +1,4 @@
 | Identificador  | Nombre              | Descripción                                  | Responsable | 
 |----------------|---------------------|----------------------------------------------|-------------|
 | [HU01]() | Consultar catálogo de álbumes       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.                       | <<@j.cardonao>>   | 
-| [HU02]() | Crear carrera         | Como usuario administrador del sistema, quiero crear una carrera indicando su nombre para permitir la realización de apuestas en ella. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema.                             | <<@j.cardonao>>   | 
+| [HU02]() | Consultar la información detallada de un ábum      |  Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.                        |   | 
