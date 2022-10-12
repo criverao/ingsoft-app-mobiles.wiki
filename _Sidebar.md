@@ -19,7 +19,6 @@
 * [Planning Poker]()
 * [UX/UI]()
 * [Retrospectiva]()
-
 #### Sprint 1
 * [Retrospectiva]()
 #### Sprint 2
