@@ -1,15 +1,9 @@
 ### Visión del Proyecto
-* [Mapa de Historias de Usuario](Mapa-de-Historias-de-Usuario)
+* [Mapa de Historias de Usuario]()
 
 ----------
-### Requerimientos
+### Diseño y Arquitectura
 * [Fase de Inicio](Requerimientos)
-
-----------
-### Arquitectura del Sistema
-
-#### [Estrategia de Arquitectura - General](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202214-Backend-Grupo27/wiki)
-* [Arquitectura Inicial](Arquitectura-Inicial)
 
 ----------
 ### Documentación para Usuarios
