@@ -3,26 +3,23 @@
 
 ----------
 ### Diseño y Arquitectura
-* [Fase de Inicio](Requerimientos)
+* [Fase de Inicio]()
 
 ----------
-### Documentación para Usuarios
-* [Manual de Usuario](Manual-de-usuario)
+
+### Pruebas
+* [Fase de Inicio]()
+
 ----------
 ### Seguimiento y Control
-#### Fase de Inicio
-* [Canvas de equipo](Canvas-de-equipo)
-* [GitFlow](GitFlow)
-* [Velocidad del equipo](Velocidad-del-equipo)
-* [Planning Poker](Planning-Pocker)
-* [Identificación de Riesgos](Identificacion-de-Riesgos)
+
+#### Inception
+* [GitFlow]()
+* [Planning Poker]()
+
 #### Sprint 1
-* [Daily meeting](Daily-Sprint-1)
-* [Sprint Review](Sprint-Review)
-* [Sprint Retrospective](Sprint-retrospective-1)
+* [Sprint Retrospective]()
 #### Sprint 2
-* [Velocidad del equipo](velocidad-de-equipo-Sprint2)
-* [Daily meeting](Daily-Sprint-2)
-* [Bad Smells](Bad-Smells)
-* [Sprint Review](Sprint-review2)
-* [Sprint Retrospective](Sprint-retrospectiva-2)
+* [Sprint Retrospective]()
+#### Sprint 3
+* [Sprint Retrospective]()
