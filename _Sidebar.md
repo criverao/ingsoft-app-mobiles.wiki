@@ -1,15 +1,15 @@
 ### Proyecto
-* [Mapa de Historias de Usuario]()
+* Mapa de Historias de Usuario
 * [Backlog](backlog)
 
 ----------
 ### Diseño y Arquitectura
-* [Arquitectura Inicial]()
+* Arquitectura Inicial
 
 ----------
 
 ### Pruebas
-* [Estrategia de pruebas]()
+* Estrategia de pruebas
 
 ----------
 ### Seguimiento y Control
