@@ -1,0 +1,3 @@
+| Identificador  | Nombre              | Descripción                                  | Responsable | 
+|----------------|---------------------|----------------------------------------------|-------------|
+| [HU001](HU001) | Ver carreras        | Como usuario administrador, quiero abrir la pantalla principal del sistema, para ver la descripción de E-porra y el listado de las carreras que tengo registradas. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema.                              | <<@j.cardonao>>   | 
