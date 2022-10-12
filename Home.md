@@ -1,6 +1,6 @@
 ## Información del equipo de desarrollo
 
-Proyecto: | Vinilos Android Native App
+Proyecto: | Vinilos Android App
 -- | -- |
 **Grupo:** | Grupo 27 
 
