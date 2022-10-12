@@ -3,12 +3,12 @@
 
 ----------
 ### Diseño y Arquitectura
-* [Fase de Inicio]()
+* [Arquitectura Inicial]()
 
 ----------
 
 ### Pruebas
-* [Fase de Inicio]()
+* [Estrategia de pruebas]()
 
 ----------
 ### Seguimiento y Control
