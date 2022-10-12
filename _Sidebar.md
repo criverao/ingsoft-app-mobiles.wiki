@@ -17,10 +17,12 @@
 #### Inception
 * [GitFlow]()
 * [Planning Poker]()
+* [UX/UI]()
+* [Retrospectiva]()
 
 #### Sprint 1
-* [Sprint Retrospective]()
+* [Retrospectiva]()
 #### Sprint 2
-* [Sprint Retrospective]()
+* [Retrospectiva]()
 #### Sprint 3
-* [Sprint Retrospective]()
+* [Retrospectiva]()
