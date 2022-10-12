@@ -14,6 +14,8 @@
 ----------
 ### Seguimiento y Control
 
+#### Reuniones semanales
+* [Reunión]()
 #### Inception
 * [GitFlow]()
 * [Planning Poker]()
