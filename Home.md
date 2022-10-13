@@ -8,10 +8,10 @@ Proyecto: | Vinilos Android App
 
 | Nombre                         | Rol                             | Correo      |
 | ------------------------------ | -----------                     | ----------- |
-| Jorge Andres Cardona Ortiz     | Team Member                     | j.cardonao  |
 | César Hernán Garcia            | Team Member                     | ch.garciaa1 |
 | Alvaro Andres Perez Avilan     | Team Member                     | aa.pereza1  |
 | Cesar Alexander Rivera Ordoñez | Team Member                     | c.riverao   |
+| Jorge Andres Cardona Ortiz     | Team Member                     | j.cardonao  |
 
 ## Generalidades del proyecto
 
