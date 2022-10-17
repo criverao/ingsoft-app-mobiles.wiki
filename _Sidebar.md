@@ -17,7 +17,7 @@
 #### Reuniones semanales
 * [Evidencias](evidencias)
 #### Inception
-* GitFlow
+* [GitFlow](GitFlow)
 * Planning Poker
 * [Diseño de UX/UI](Diseño-de-UX-UI)
 * Retrospectiva
