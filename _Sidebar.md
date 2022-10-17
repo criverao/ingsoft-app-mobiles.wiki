@@ -1,6 +1,6 @@
 ### Proyecto
-* Mapa de Historias de Usuario
 * [Backlog](backlog)
+* [Puntos de HU]()
 
 ----------
 ### Diseño y Arquitectura
