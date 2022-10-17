@@ -1,10 +1,10 @@
-| Identificador | Nombre                                              | PHU | Responsable | 
+| Identificador | Nombre                                              | PHU | Milestone | 
 |---------------|-----------------------------------------------------|-----|-------------|
-| HU01          | Consultar catálogo de álbumes                       | 5   | criverao  | 
-| HU02          | Consultar la información detallada de un álbum      | 13  | criverao  | 
-| HU03          | Consultar el listado de artistas                    | 5   | cesa96 | 
-| HU04          | Consultar la información detallada de un artista    | 13  | cesa96 | 
-| HU05          | Consultar listado de coleccionistas                 | 5   | PereAnd  | 
-| HU06          | Consultar la información detallada de coleccionista | 8   | PereAnd  | 
-| HU07          | Crear un álbum                                      | 8   | ingecar  | 
-| HU08          | Asociar tracks con un álbum                         | 3   | ingecar  | 
+| HU01          | Consultar catálogo de álbumes                       | 5   | Sprint1  | 
+| HU02          | Consultar la información detallada de un álbum      | 13  | Sprint2  | 
+| HU03          | Consultar el listado de artistas                    | 5   | Sprint1 | 
+| HU04          | Consultar la información detallada de un artista    | 13  | Sprint3 | 
+| HU05          | Consultar listado de coleccionistas                 | 5   | Sprint2  | 
+| HU06          | Consultar la información detallada de coleccionista | 8   | Sprint3  | 
+| HU07          | Crear un álbum                                      | 8   | Sprint2  | 
+| HU08          | Asociar tracks con un álbum                         | 3   | Sprint3  | 
