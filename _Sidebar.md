@@ -1,6 +1,6 @@
 ### Proyecto
 * [Backlog de Producto](Backlog-de-Producto)
-* [Puntos de HU]()
+* [Puntos de HU](Puntos-de-HU)
 
 ----------
 ### Diseño y Arquitectura
