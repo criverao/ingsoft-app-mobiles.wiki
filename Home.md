@@ -42,7 +42,7 @@ Todos los integrantes actualizan diariamente el tablero con los avances y se com
 
 ### Roles
 
-Como líder de equipo se nombra a Cesar Rivera para la revisión de calidad de código fuente e integración a la rama principal del repositorio y a Jorge Cardona como coordinador del proyecto para llevar métricas de seguimiento del equipo y mantener actualizada la WIKI con los soportes y documentos requeridos para cada sprint. 
+Como líder de equipo se nombra a Cesar Rivera (criverao) para la revisión de calidad de código fuente e integración a la rama principal del repositorio y a Jorge Cardona (ingecar) como coordinador del proyecto para llevar métricas de seguimiento del equipo y mantener actualizada la WIKI con los soportes y documentos requeridos para cada sprint. 
 
 ### Entregas
 
@@ -50,7 +50,7 @@ Los fines de semana el equipo se reúne a la hora acordada para verificar que se
 
 ### Flujo de Trabajo
 
-Para el control de código fuente del proyecto se utilizará el flujo GitFlow. 
+Para el control de código fuente del proyecto se utilizará el flujo [GitFlow](GitFlow). 
 
 ## Generalidades del proyecto
 
