@@ -19,7 +19,7 @@
 #### Inception
 * GitFlow
 * Planning Poker
-* [Diseño de UX/UI](Diseno-de-ux-ui)
+* [Diseño de UX/UI](Diseño-de-UX-UI)
 * Retrospectiva
 #### Sprint 1
 * Retrospectiva
