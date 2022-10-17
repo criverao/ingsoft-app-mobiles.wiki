@@ -14,8 +14,8 @@ Proyecto: | Vinilos Android App
 | ------------------------------ | -----------                     | ----------- | ----------- |
 | César Hernán Garcia            | Team Member                     | ch.garciaa1@uniandes.edu.co | cesa96 |
 | Alvaro Andrés Pérez Avilan     | Team Member                     | aa.pereza1@uniandes.edu.co  | PereAnd |
-| Cesar Alexander Rivera Ordoñez | Team Member                     | c.riverao@uniandes.edu.co   | criverao |
-| Jorge Andres Cardona Ortiz     | Team Member                     | j.cardonao@uniandes.edu.co  | ingecar |
+| Cesar Alexander Rivera Ordoñez | Team Member (Líder técnico)     | c.riverao@uniandes.edu.co   | criverao |
+| Jorge Andres Cardona Ortiz     | Team Member (Coordinador)       | j.cardonao@uniandes.edu.co  | ingecar |
 
 ## Acuerdos del equipo de trabajo
 
