@@ -15,7 +15,14 @@
 ### Seguimiento y Control
 
 #### Reuniones semanales
-* [Evidencias](evidencias)
+* [Semana 1](evidencias)
+* Semana 2
+* Semana 3
+* Semana 4
+* Semana 5
+* Semana 6
+* Semana 7
+* Semana 8
 #### Inception
 * [GitFlow](GitFlow)
 * Planning Poker
