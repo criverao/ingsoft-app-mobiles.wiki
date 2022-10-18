@@ -1,6 +1,6 @@
 | Identificador | Nombre                                              | PHU | Milestone | 
 |---------------|-----------------------------------------------------|-----|-------------|
-| [HU01](HU01)          | Consultar catálogo de álbumes                       | 5   | Sprint1  | 
+| HU01          | Consultar catálogo de álbumes                       | 5   | Sprint1  | 
 | HU02          | Consultar la información detallada de un álbum      | 13  | Sprint2  | 
 | HU03          | Consultar el listado de artistas                    | 5   | Sprint1 | 
 | HU04          | Consultar la información detallada de un artista    | 13  | Sprint3 | 
