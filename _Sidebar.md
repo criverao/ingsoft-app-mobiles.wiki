@@ -3,10 +3,6 @@
 * [Puntos de HU](Puntos-de-HU)
 
 ----------
-### Diseño y Arquitectura
-* Arquitectura Inicial
-
-----------
 
 ### Pruebas
 * Estrategia de pruebas
