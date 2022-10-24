@@ -25,7 +25,6 @@
 * Semana 8
 #### Inception
 * [GitFlow](GitFlow)
-* Planning Poker
 * [Diseño de UX/UI](Diseño-de-UX-UI)
 * Retrospectiva
 #### Sprint 1
