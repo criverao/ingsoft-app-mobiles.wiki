@@ -22,7 +22,7 @@
 #### Inception
 * [GitFlow](GitFlow)
 * [Diseño de UX/UI](Diseño-de-UX-UI)
-* Retrospectiva
+* [Retrospectiva](Retrospectiva-Inception)
 #### Sprint 1
 * Retrospectiva
 #### Sprint 2
