@@ -24,6 +24,7 @@
 * [Diseño de UX/UI](Diseño-de-UX-UI)
 * [Retrospectiva](Retrospectiva-Inception)
 #### Sprint 1
+* Planeación
 * Retrospectiva
 #### Sprint 2
 * Retrospectiva
