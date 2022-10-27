@@ -24,7 +24,7 @@
 * [Diseño de UX/UI](Diseño-de-UX-UI)
 * [Retrospectiva](Retrospectiva-Inception)
 #### Sprint 1
-* Planeación
+* (Planeación)[https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/ERnk2L0iuApGppaCgkKQ1kYBdfXgnzZ6BXGROqKT_y0tzA?e=VidmmC]
 * Retrospectiva
 #### Sprint 2
 * Retrospectiva
