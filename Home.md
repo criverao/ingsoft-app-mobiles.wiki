@@ -4,9 +4,9 @@ Bienvenido a la documentación del proyecto de nuestro equipo de desarrollo
 
 ## Información del equipo de desarrollo
 
-Proyecto: | Vinilos Android App
+Proyecto: | Vinilos Android App |
 -- | -- |
-**Grupo:** | 
+**Grupo:** |  23 |
 
 ### Integrantes
 
