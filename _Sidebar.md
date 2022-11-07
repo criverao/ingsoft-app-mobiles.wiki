@@ -26,7 +26,7 @@
 * [Retrospectiva](Retrospectiva-Inception)
 #### Sprint 1
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/ERnk2L0iuApGppaCgkKQ1kYBdfXgnzZ6BXGROqKT_y0tzA?e=VidmmC)
-* [Resultado de Pruebas]()
+* [Resultado de Pruebas](Pruebas-Sprint-1)
 * Retrospectiva
 #### Sprint 2
 * Retrospectiva
