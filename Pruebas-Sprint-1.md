@@ -1,6 +1,5 @@
-De acuerdo a la estrategia de pruebas diseñada por el equipo se deben realizar pruebas manuales de interfaz gráfica y pruebas E2E con Espresso para las historias de usuario listar álbumes y listar artistas del presente sprint. 
+De acuerdo a la estrategia de pruebas diseñada por el equipo se deben realizar pruebas manuales de interfaz gráfica y pruebas E2E con Espresso para las historias de usuario listar álbumes y listar artistas del presente sprint con los siguientes resultados:
 
-## Sprint 1
 
 | Historia | Nombre                                              | Pruebas E2E | ISSUES | 
 |---------------|-----------------------------------------------------|-----|-------------|
