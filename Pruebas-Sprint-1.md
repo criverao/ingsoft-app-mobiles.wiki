@@ -1,10 +1,10 @@
-## Estimación de historias de usuario:
+## Pruebas historias de usuario Sprint 1:
 
-La actividad de estimación de los puntos para las historias de usuarios se realizó mediante la técnica de Planning Pocker en la herramienta planningpokeronline.com y utilizando la serie de Fibonacci (1, 2, 3, 5, 8, 13, 21, etc) como el sistema de votación para los puntos de cada historia. 
+De acuerdo a la estrategia de pruebas diseñada por el equipo se deben realizar pruebas manuales de interfaz gráfica y pruebas E2E con Espresso para las historias de usuario listar álbumes y listar artistas del presente sprint. 
 
 ## Sprint 1
 
-| Identificador | Nombre                                              | Pruebas E2E | ISSUES | 
+| Historia | Nombre                                              | Pruebas E2E | ISSUES | 
 |---------------|-----------------------------------------------------|-----|-------------|
 | [HU01](HU01)  | Consultar catálogo de álbumes                       | OK   | 0  | 
 | [HU03](HU03)  | Consultar el listado de artistas                    | OK  | 0 | 
