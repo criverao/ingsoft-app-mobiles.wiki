@@ -29,7 +29,7 @@
 * [Resultado de Pruebas](Pruebas-Sprint-1)
 * Retrospectiva
 #### Sprint 2
-* [Planeación]
+* Planeación
 * Retrospectiva
 #### Sprint 3
 * Retrospectiva
