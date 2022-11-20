@@ -1,4 +1,4 @@
-De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar pruebas para las historias de usuario listar álbumes y listar artistas del presente sprint. Los resultados fueron los siguientes:
+De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar pruebas para las historias de usuario consultar la información detallada de un álbum,  consultar listado de coleccionistas y crear álbum del presente sprint. Los resultados fueron los siguientes:
 
 
 | Historia | Nombre                                              |Escenarios| Pruebas E2E | Issues | 
