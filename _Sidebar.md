@@ -32,7 +32,7 @@
 #### Sprint 2
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/Ea3gwagIPmdMlFVLVabfITIBftk1bP2eQnFQH3RYGDhsBQ?e=xkZL5E)
 * [Micro-optimizaciones](Micro-optimizacionesV1)
-* [Reporte de perfilamiento](PerfilamientoV1)
+* [Reporte de perfilamiento](Perfilamiento-Sprint-2)
 * [Resultado de pruebas]()
 * [Burndown Chart]()
 * Retrospectiva
