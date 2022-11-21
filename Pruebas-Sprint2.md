@@ -12,11 +12,10 @@ De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar
 | [HU05](HU05)  | Consultar listado de coleccionistas             | 1. Se visualiza el listado de todos los coleccionistas, con su foto,  nombre e email.     |           |       | 
 |               |                                                 | 2. Se muestra correctamente el encabezado correspondiente a Coleccionistas      
 |               |              | 3. Se puede navegar desde esta ventana a otras opciones de menú de la aplicación |           |       | 
-| [HU07](HU07)  | Crear un álbum              | 1. Existen validaciones para los campos solicitados.    |           |       | 
-|               |                             | 2. Se muestra correctamente el encabezado de álbum   |           |       | 
-|               |                             | 3. Se muestra un botón de cancelar para abandonar el proceso  |           |       | 
-|               |                             | 4. Se muestra un botón de crear para añadir un nuevo álbum   |           |       | 
-|               |                             | 5. Se visualiza el nuevo álbum creado en el listado   |           |       | 
+| [HU07](HU07)  | Crear un álbum              | 1. Se muestra correctamente el encabezado de álbum     |           |       | 
+|               |                             | 2. Se muestra un botón de cancelar para abandonar el proceso   |           |       | 
+|               |                             | 3. Se muestra un botón de crear para añadir un nuevo álbum |           |       | 
+|               |                             | 4. Se visualiza el nuevo álbum creado en el listado  |           |       | 
 
 Se realizaron pruebas manuales y automatizadas con Expresso, las cuales no arrojaron ningún error.
 Dichas pruebas se realizaron usando el emulador integrado en Android Studio, en las versiones Lollipop y Marshmallow, así como en dispositivos físicos con la última versión disponible.
