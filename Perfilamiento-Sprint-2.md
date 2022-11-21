@@ -10,9 +10,20 @@ Posteriormente se observaron los resultados y se compararon las gráficas propor
 
 | HU     | Descripción                                                                                        | Observaciones                                                                                                                                                                                                      |
 | ------ | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 01     | Se ingresa a la vista de Álbumes cargando la lista del RecycleView                                 | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Sin Embargo, se observa que el scroll de items en la lista no funciona de manera adecuada.                                 |
-| 01-AD1 | Se ingresa a la vista de Álbumes cargando una lista de mas álbumes con imágenes de alta resolución | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Pero aumenta considerablemente el uso de Red en la aplicación y se observan picos de uso en los cambios de pestañas.       |
-| 02     | Se ingresa al detalle de Álbumes cargando sus componentes. Ej. Lista de Canciones                  | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Se observa también cierto retraso al navegar por el ScrollView. En este caso se observa un aumento en el uso de RAM y RED. |
-| 03     | Se ingresa a la vista de Artistas                                                                  | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria.                                                                                                                            |
+| 01     | Se ingresa a la vista de Álbumes cargando la lista del RecycleView                                 | No se observa un aumento considerable en en uso de CPU o algún posible pico de memoria.                                 |
+| 01-AD1 | Se ingresa a la vista de Álbumes cargando una lista de mas álbumes con imágenes de media-alta resolución | No se observa un aumento considerable en en uso de CPU o algún posible pico de memoria. Pero aumenta considerablemente el uso de Red en la aplicación y se observan picos de uso en los cambios de pestañas debido al peso de los archivos.       |
+| 02     | Se ingresa a la función de creación de Álbumes cargando sus componentes de interfaz. Ej. Campos de texto y selectores para fechas | No se observa un aumento considerable en en uso de CPU o algún posible pico de memoria. Se observa un aumento en el uso de RAM y RED. |
+| 03     | Se ingresa a la vista de Artistas                                                                  | No se observa un aumento considerable en en uso de CPU o algún posible pico de memoria.                                                                                                                            |
 | 05     | Se ingresa a la vista de listado de Coleccionistas                                                 | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Se observa un aumento en la actividad de CPU y Red al cambiar entre pestañas debido a la carga de datos.                   |
-| 08     | Se ingresa evento para asociar track con álbum                                                     | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria.                                                                                                                            |
+
+#### Nota:
+Se observa una relación en el aumento de uso de Energía en el dispositivo proporcional al número de peticiones web ejecutadas en los eventos. Y se decide optimizar el consumo del API que tiene la aplicación
+
+### Conclusiones e Issues
+La aplicación se ve afectada en aspectos como la Memoria y Red cuando las listas de items tienden a ser grandes en cualquiera de las vistas. Por lo que se considera necesario en general las siguientes acciones para mejorar el comportamiento:
+
+* Reducir la cantidad de peticiones aplicando una táctica de caching que se realizan sobre todo entre cambios de pestañas.
+* Optimizar el uso de imágenes en las listas en tamaño.
+* Aplicar Corrutinas en las listas donde se prevee tener una gran cantidad de Items como Coleccionistas y Álbumes.
+
+
