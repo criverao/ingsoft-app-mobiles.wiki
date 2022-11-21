@@ -2,9 +2,9 @@
 
 Se observó el funcionamiento de la aplicación en 3 dispositivos diferentes, con el fin de tener una visión amplia de la aplicación y del correcto funcionamiento de la misma.
 
-Redmi Node 11 Android 10 Físico
-Nexus 6 API 31 Android S Virtual
-Xiaomi Poco X3 Android 12 Físico
+1. Redmi Node 11 Android 10 Físico
+2. Nexus 6 API 31 Android S Virtual
+3. Xiaomi Poco X3 Android 12 Físico
 
 Posteriormente se observaron los resultados y se compararon las gráficas proporcionadas por el Profiler
 
@@ -17,13 +17,13 @@ Posteriormente se observaron los resultados y se compararon las gráficas propor
 | 05     | Se ingresa a la vista de listado de Coleccionistas                                                 | No se observa un aumento considerable en en uso de CPU o algún posible leak de memoria. Se observa un aumento en la actividad de CPU y Red al cambiar entre pestañas debido a la carga de datos.                   |
 
 #### Nota:
-Se observa una relación en el aumento de uso de Energía en el dispositivo proporcional al número de peticiones web ejecutadas en los eventos. Y se decide optimizar el consumo del API que tiene la aplicación
+Se observa una relación en el aumento de uso de Energía en el dispositivo proporcional al número de peticiones web ejecutadas en los eventos. También es necesario tener en cuenta los recursos de hardware de cada dispositivo
 
 ### Conclusiones e Issues
-La aplicación se ve afectada en aspectos como la Memoria y Red cuando las listas de items tienden a ser grandes en cualquiera de las vistas. Por lo que se considera necesario en general las siguientes acciones para mejorar el comportamiento:
+La aplicación se ve afectada en aspectos como la Memoria y Red cuando las listas de items tienden a ser grandes en cualquiera de las vistas, o cuando las imágenes son de alta resolución. Por tal motivo, se proponen las siguientes acciones de mejora, con el fin de tener un mejor comportamiento en la siguiente entrega:
 
-* Reducir la cantidad de peticiones aplicando una táctica de caching que se realizan sobre todo entre cambios de pestañas.
-* Optimizar el uso de imágenes en las listas en tamaño.
-* Aplicar Corrutinas en las listas donde se prevee tener una gran cantidad de Items como Coleccionistas y Álbumes.
+* Reducir la cantidad de peticiones aplicando una táctica de caching que se realizan sobre todo entre cambios de pestañas, con el fin de no hacer una nueva petición al servidor cada que se pase por una pestaña específica.
+* Optimizar el uso de imágenes en las listas en tamaño, teniendo una en baja resolución para la miniatura y otra de alta resolución para la vista detallada de cada ítem.
+* Aplicar corrutinas en las listas donde se prevee tener una gran cantidad de Items como Coleccionistas y Álbumes.
 
 
