@@ -13,4 +13,4 @@ Todos los miembros del equipo se reunieron y dialogaron sobre los puntos plantea
 
 A continuación se encuentra la evidencia de la reunión de planeación realizada por el equipo el día lunes de la semana
 
-[Video resumen de la reunión]()
+[Video resumen de la reunión](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/EavKVz5iikpEsYpxTe8Vge8BrrEWp73ncbEevK_tYufKNg?e=EyTxLq)
