@@ -34,7 +34,7 @@
 * [Micro-optimizaciones](Micro-optimizaciones-Sprint-2)
 * [Reporte de perfilamiento](Perfilamiento-Sprint-2)
 * [Resultado de pruebas](Pruebas-Sprint2)
-* [Burndown Chart]()
+* Burndown Chart
 * Retrospectiva
 #### Sprint 3
 * Retrospectiva
