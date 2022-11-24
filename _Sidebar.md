@@ -37,4 +37,5 @@
 * Burndown Chart
 * Retrospectiva
 #### Sprint 3
+* Planeación
 * Retrospectiva
