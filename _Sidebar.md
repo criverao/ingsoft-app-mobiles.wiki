@@ -34,8 +34,8 @@
 * [Micro-optimizaciones](Micro-optimizaciones-Sprint-2)
 * [Reporte de perfilamiento](Perfilamiento-Sprint-2)
 * [Resultado de pruebas](Pruebas-Sprint2)
-* Burndown Chart
-* Retrospectiva
+* [Burndown Chart](Burndown-Sprint-2)
+* [Retrospectiva](https://miro.com/app/board/uXjVPAEwGfE=/?share_link_id=764174508438)
 #### Sprint 3
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/EavKVz5iikpEsYpxTe8Vge8BrrEWp73ncbEevK_tYufKNg?e=EyTxLq)
 * Reflexión Sprint 2
