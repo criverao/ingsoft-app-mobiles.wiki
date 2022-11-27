@@ -27,8 +27,8 @@
 #### Sprint 1
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/ERnk2L0iuApGppaCgkKQ1kYBdfXgnzZ6BXGROqKT_y0tzA?e=VidmmC)
 * [Resultado de Pruebas](Pruebas-Sprint-1)
-* [Retrospectiva](Retrospectiva-Sprint-1)
 * [Burndown Chart](Burndown-Sprint-1)
+* [Retrospectiva](Retrospectiva-Sprint-1)
 #### Sprint 2
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/Ea3gwagIPmdMlFVLVabfITIBftk1bP2eQnFQH3RYGDhsBQ?e=xkZL5E)
 * [Micro-optimizaciones](Micro-optimizaciones-Sprint-2)
