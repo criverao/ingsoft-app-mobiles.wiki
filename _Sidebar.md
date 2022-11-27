@@ -40,5 +40,8 @@
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/EavKVz5iikpEsYpxTe8Vge8BrrEWp73ncbEevK_tYufKNg?e=EyTxLq)
 * Burndown Chart
 * Reporte de perfilamiento
+* Micro-optimizaciones y buenas prácticas
 * Resultado de pruebas
+* Buenas prácticas
+* Análisis de Accesibilidad
 * Retrospectiva
