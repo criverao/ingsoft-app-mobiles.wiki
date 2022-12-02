@@ -19,7 +19,7 @@
 * [Semana 5](Evidencia-Reunión-Planeación-Semana-5)
 * [Semana 6](Evidencia-Reunión--Planeación-Semana-6)
 * [Semana 7](Evidencia-Reunión--Planeación-Semana-7)
-* Semana 8
+* [Semana 8](Evidencia-Reunión--Planeación-Semana-8)
 #### Inception
 * [GitFlow](GitFlow)
 * [Diseño de UX/UI](Diseño-de-UX-UI)
