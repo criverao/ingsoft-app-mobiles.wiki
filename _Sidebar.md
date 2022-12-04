@@ -41,4 +41,4 @@
 * Reporte de perfilamiento
 * Micro-optimizaciones y buenas prácticas
 * Resultado de pruebas
-* Análisis de Accesibilidad
+* Reporte de Accesibilidad
