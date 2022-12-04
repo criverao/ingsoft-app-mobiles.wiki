@@ -42,5 +42,3 @@
 * Micro-optimizaciones y buenas prácticas
 * Resultado de pruebas
 * Análisis de Accesibilidad
-* Burndown Chart
-* Retrospectiva
