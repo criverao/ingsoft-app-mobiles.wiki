@@ -41,7 +41,6 @@
 * Reporte de perfilamiento
 * Micro-optimizaciones y buenas prácticas
 * Resultado de pruebas
-* Buenas prácticas
 * Análisis de Accesibilidad
 * Burndown Chart
 * Retrospectiva
