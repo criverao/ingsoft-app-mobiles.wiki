@@ -40,5 +40,5 @@
 * [Planeación](https://uniandes-my.sharepoint.com/:v:/g/personal/c_riverao_uniandes_edu_co/EavKVz5iikpEsYpxTe8Vge8BrrEWp73ncbEevK_tYufKNg?e=EyTxLq)
 * Reporte de perfilamiento
 * [Micro-optimizaciones y buenas prácticas](micro-optimizaciones-y-buenas-practicas)
-* Resultado de pruebas
+* [Resultado de pruebas](Pruebas-Sprint3)
 * [Reporte de Accesibilidad](Reporte-de-Accesibilidad)
