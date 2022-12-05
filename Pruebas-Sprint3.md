@@ -3,12 +3,15 @@ De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar
 
 | Historia | Nombre                                              |Escenarios| Pruebas E2E | Issues | 
 |---------------|------------------------------------------------|----------|-------------|--------|
-| [HU04](HU04)  | Consultar la información detallada de un artista              | 1. Se visualiza el listado de todos los álbumes con foto,  año, título y descripción        |      OK     |    0   | 
-|               |              | 2. Se muestra correctamente el encabezado de álbum        |      OK     |    0   | 
-|               |              | 3. Se puede dar click a un álbum y acceder a los detalles     |     OK      |    0   | 
-|               |              | 4. Se puede ver correctamente el encabezado detalle de álbum      |     OK      |   0    | 
+| [HU04](HU04)  | Consultar la información detallada de un artista              | 1. Se visualiza el listado de todos los artistas con nombre y tipo       |      OK     |    0   | 
+|               |              | 2. Se puede dar click a un artista y acceder a los detalles      |      OK     |    0   | 
+|               |              | 3. Se muestra correctamente el encabezado detalle de artista   |     OK      |    0   | 
+|               |              | 4. Se puede ver correctamente la foto, nombre, fecha de creación y tipo de artista     |     OK      |   0    | 
 |               |              | 5. Se puede ver los detalles de álbum con sus canciones, comentarios y acerca del álbum    |     OK      | 0
-|               |              | 6. Se puede navegar desde esta ventana a otras opciones de menú de la aplicación |      OK     |    0   | 
+|               |              | 6. Se puede ver los lanzamientos realizados por el artista con foto, año, nombre y descripción | OK | 0 | 
+|               |              | 7. Se puede ver el titulo de la sección "Acerca de la banda" con la descripción|      OK     |    0   | 
+|               |              | 8. Se puede ver el titulo de la sección "Premios" con el año y la descripción|      OK     |    0   | 
+|               |              | 9. Se puede navegar desde esta ventana a otras opciones de menú de la aplicación |      OK     |    0   | 
 | [HU06](HU06)  | Consultar la información detallada de coleccionista           | 1. Se visualiza el listado de todos los coleccionistas, con su foto,  nombre e email.     |      OK     |    0   | 
 |               |        | 2. Se muestra correctamente el encabezado correspondiente a Coleccionistas   |      OK       |        0    |   
 |             |            | 3. Se puede navegar desde esta ventana a otras opciones de menú de la aplicación |    OK       |    0   | 
