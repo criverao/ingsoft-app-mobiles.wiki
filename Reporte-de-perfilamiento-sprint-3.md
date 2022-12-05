@@ -7,7 +7,7 @@ Se observó el funcionamiento de la aplicación en 3 dispositivos diferentes, co
 
 Posteriormente se observaron los resultados y se compararon las gráficas proporcionadas por el Profiler
 
-_**Nota: Se debe tener en cuenta que para cada una de las pruebas relacionadas a continuación, se eliminó la Caché generada por la aplicación, con el fin de que se viera reflejado el esfuerzo que tendría que hacer un dispositivo móvil, la primera vez que inicie Vinilos.**_
+_**Nota: Se debe tener en cuenta que antes de ejecutar cada una de las pruebas para las historias de usuario relacionadas, se eliminó la caché del equipo, con el fin de medir el esfuerzo que debe hacer el dispositivo la primera vez que inicie Vinilos. Esto, sabiendo que para las demás veces, el esfuerzo será menor, de acuerdo con las buenas prácticas para uso de memoria y desempeño como el Caching**_
 
 |HU|Descripción|Observaciones|
 |:----|:----|:----|
