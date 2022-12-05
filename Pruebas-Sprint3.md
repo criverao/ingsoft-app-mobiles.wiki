@@ -22,7 +22,7 @@ De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar
 |               |                             | 2. Se puede registrar una canción añadiendo nombre y duración   |     OK      |    0   | 
 |               |                             | 2. Se muestra un botón de cancelar para abandonar el proceso   |     OK      |    0   | 
 |               |                             | 3. Se muestra un botón de crear para añadir una nueva canción |     OK      |    0   | 
-|               |                             | 4. Se visualiza la nuevo canción creada  |      OK     |    0   | 
+|               |                             | 4. Se visualiza la nueva canción creada  |      OK     |    0   | 
 
 Se realizaron pruebas manuales y automatizadas con Expresso, las cuales no arrojaron ningún error.
 Dichas pruebas se realizaron usando el emulador integrado en Android Studio, en las versiones Lollipop y Marshmallow, así como en dispositivos físicos con la última versión disponible.
