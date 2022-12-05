@@ -26,7 +26,7 @@ Por último, en los warnings correspondientes al apartadode Kotlin, se logró di
 # Uso de las buenas prácticas
 
 En el transcurso del Sprint 3, se continuó con el uso de las buenas prácticas vistas, con el fin de optimizar el uso de memoria y prevenir ANRs como los siguientes:
-* Se actualizó la versión de la librería Picasso, teniendo en cuenta que esta es quien administra el reciclado de imágenes, las transforma con un uso de memoria mínimo y también se encarga de realizarles el caching automático de memoria y disco
+* Se actualizó la versión de la librería Glade, teniendo en cuenta que esta es quien administra el reciclado de imágenes, las transforma con un uso de memoria mínimo y también se encarga de realizarles el caching automático de memoria y disco
 * Se aplicó la técnica de Caching, con el fin de reducir las peticiones realizadas en el cambio de pestañas (Álbumes, Artistas y Coleccionistas)
 * Se implementó el uso de Corrutinas en lugares de la aplicación en donde se encuentra mayor cantidad de ítems, como es el caso de los Artistas y los Álbumes.
 
