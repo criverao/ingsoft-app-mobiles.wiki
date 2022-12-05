@@ -3,7 +3,7 @@ De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar
 
 | Historia | Nombre                                              |Escenarios| Pruebas E2E | Issues | 
 |---------------|------------------------------------------------|----------|-------------|--------|
-| [HU04](HU04)  | Consultar la información detallada de un álbum               | 1. Se visualiza el listado de todos los álbumes con foto,  año, título y descripción        |      OK     |    0   | 
+| [HU04](HU04)  | Consultar la información detallada de un artista              | 1. Se visualiza el listado de todos los álbumes con foto,  año, título y descripción        |      OK     |    0   | 
 |               |              | 2. Se muestra correctamente el encabezado de álbum        |      OK     |    0   | 
 |               |              | 3. Se puede dar click a un álbum y acceder a los detalles     |     OK      |    0   | 
 |               |              | 4. Se puede ver correctamente el encabezado detalle de álbum      |     OK      |   0    | 
