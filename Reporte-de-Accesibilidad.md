@@ -1,8 +1,12 @@
-Mediante el uso de la aplicación **Prueba de accesibilidad** de Google se generó un análisis de la aplicación y a continuación, se muestra una lista de las oportunidades para mejorar la accesibilidad de la aplicación que sugiere la herramienta. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+Mediante el uso de la aplicación **Prueba de accesibilidad** de Google se generó un análisis de la aplicación y a continuación, se muestra una lista de las oportunidades para mejorar la accesibilidad de la aplicación. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
 
-Con estos datos se procedió a realizar las modificaciones necesarias a la aplicación
+Con estos datos se procedió a realizar las modificaciones necesarias a la aplicación.
 
-| No. | Captura de pantalla | Sugerencia |
+Adicionalmente se ejecutaron pruebas utilizando TalkBack y se realizaron algunas modificaciones a la aplicación para presentar de mejor manera el contenido por medio de la lectura de la pantalla.
+
+Finalmente se realizaron algunas modificaciones, siguiendo las sugerencias reportadas por el analizador estático de la IDE Android Studio (Lint).
+
+| No. | Captura de pantalla | Sugerencias y/o oportunidades de mejora |
 | --- | ------------------- | ---------- |
 | 1 | ![screen1](https://user-images.githubusercontent.com/98676704/205522633-fe1b7d8f-d624-4609-8709-2d57872a697f.png) | **1. Elemento táctil** <br/>com.example.ingsoftappmobiles:id/add_album_button <br/>Este elemento tiene una altura de 46dp. ¿Por qué no la aumentas a 48dp o a un valor superior? <br/><br/> **2. Ajuste de texto** <br/>com.example.ingsoftappmobiles:id/action_bar <br/>Prueba a modificar los LayoutParams para permitir que el texto se amplíe. <br/><br/> **3. Descripciones de elementos [44,133][268,207]** <br/> El texto hablado de este elemento en el que no se puede hacer clic: "Álbumes" es idéntico al de otros 1 elementos. |
 | 2 | ![screen3](https://user-images.githubusercontent.com/98676704/205522639-2e799951-b672-4c6d-bcc8-75c52cf1491b.png) | **1. Elemento táctil** <br/>com.example.ingsoftappmobiles:id/create_track_button <br/>Este elemento tiene una altura de 46dp. ¿Por qué no la aumentas a 48dp o a un valor superior? <br/><br/> **2. Ajuste de texto** <br/>com.example.ingsoftappmobiles:id/action_bar <br/> Prueba a modificar los LayoutParams para permitir que el texto se amplíe. |
