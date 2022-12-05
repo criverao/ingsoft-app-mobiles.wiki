@@ -12,7 +12,7 @@ De acuerdo a la estrategia de pruebas diseñada por el equipo, se deben realizar
 | [HU06](HU06)  | Consultar la información detallada de coleccionista           | 1. Se visualiza el listado de todos los coleccionistas, con su foto,  nombre e email.     |      OK     |    0   | 
 |               |        | 2. Se muestra correctamente el encabezado correspondiente a Coleccionistas   |      OK       |        0    |   
 |             |            | 3. Se puede navegar desde esta ventana a otras opciones de menú de la aplicación |    OK       |    0   | 
-| [HU08](HU08)  | Crear un álbum              | 1. Se muestra correctamente el encabezado de álbum     |     OK      |    0   | 
+| [HU08](HU08)  | Asociar tracks con un álbum           | 1. Se muestra correctamente el encabezado de álbum     |     OK      |    0   | 
 |               |                             | 2. Se muestra un botón de cancelar para abandonar el proceso   |     OK      |    0   | 
 |               |                             | 3. Se muestra un botón de crear para añadir un nuevo álbum |     OK      |    0   | 
 |               |                             | 4. Se visualiza el nuevo álbum creado en el listado  |      OK     |    0   | 
